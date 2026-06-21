@@ -1,0 +1,14 @@
+{
+"type": "FeatureCollection",
+"name": "reproject_Hospital_Coblong",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::32748" } },
+"xy_coordinate_resolution": 1e-15,
+"features": [
+{ "type": "Feature", "properties": { "id": "node/1381753529", "@id": "node/1381753529", "amenity": "hospital", "check_date": null, "healthcare": null, "name": "Rumah Sakit Ginjal Nyonya Ra Habibie", "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 789588.403019627789035, 9238132.058421332389116 ] } },
+{ "type": "Feature", "properties": { "id": "node/1381753576", "@id": "node/1381753576", "amenity": "hospital", "check_date": null, "healthcare": null, "name": "Puskesmas Dago", "name:en": "Puskesmas" }, "geometry": { "type": "Point", "coordinates": [ 789398.546336387516931, 9239169.573811097070575 ] } },
+{ "type": "Feature", "properties": { "id": "node/1388222204", "@id": "node/1388222204", "amenity": "hospital", "check_date": "2026-04-25", "healthcare": null, "name": "Puskesmas Cikutra Lama", "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 790347.492993676103652, 9237465.370350094512105 ] } },
+{ "type": "Feature", "properties": { "id": "node/2133741445", "@id": "node/2133741445", "amenity": "hospital", "check_date": null, "healthcare": null, "name": "Rumah Sakit Ginjal", "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 789558.954645744990557, 9238140.641395710408688 ] } },
+{ "type": "Feature", "properties": { "id": "node/6141666686", "@id": "node/6141666686", "amenity": "hospital", "check_date": null, "healthcare": null, "name": "Puskesmas Sekeloa", "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 789198.507201194297522, 9237654.453562345355749 ] } },
+{ "type": "Feature", "properties": { "id": "node/9676725113", "@id": "node/9676725113", "amenity": "hospital", "check_date": null, "healthcare": "hospital", "name": "Rumah Sakit Rizky Bersalin", "name:en": null }, "geometry": { "type": "Point", "coordinates": [ 789509.927980851265602, 9237765.654095284640789 ] } }
+]
+}
